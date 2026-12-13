@@ -91,4 +91,5 @@ The analysis suggests that moderate generative-AI use may coexist with positive 
 - Add confidence intervals and statistical tests.
 
 ## Author
-Add your name, LinkedIn profile, and portfolio link here.
+Pfariso Marvelous Nedzamba
+www.linkedin.com/in/pfariso-marvelous-nedzamba-21ba10215
